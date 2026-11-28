@@ -1,0 +1,3 @@
+Ejecuta: python "../software factory/install.py" --target . --sprint 1 --git-provider github --git-remote-url 'https://github.com/ORG/REPO.git' --git-default-branch main --git-user-name 'Tu Nombre' --git-user-email 'tu@email.com'
+
+Después verifica con: python .claude/skills/software-factory/scripts/check_gates.py --root . --sprint 1

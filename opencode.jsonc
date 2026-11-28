@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // El orquestador necesita poder lanzar subagentes incluso si él mismo fue
+  // invocado como subagente (por defecto OpenCode limita la profundidad a 1).
+  "experimental": {
+    "subagent_depth": 2,
+  },
+  // El skill software-factory se descubre automáticamente desde .claude/skills
+  // y .agents/skills. AGENTS.md se carga como instrucción del proyecto.
+}
