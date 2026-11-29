@@ -345,3 +345,7 @@ docs/                                  ← se genera al usar el skill
 ├── backlog/
 └── sprints/sprint-N/
 ```
+
+## 11. Controles deterministas (v1.1)
+
+Consulta [la guía del runner independiente](docs/factory-v1.1.md). El runner ejecuta políticas G0–G4 aprobadas, registra evidencia vinculada al commit y falla ante errores. No sustituye los scripts originales ni la aprobación humana G5/G6.
